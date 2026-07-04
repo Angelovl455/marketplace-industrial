@@ -1,0 +1,6 @@
+{
+  "name": "Marketplace Industrial de Construcción",
+  "description": "Plataforma industrial de materiales de construcción con pasarela de pagos integrada, gestión de inventarios en tiempo real y despacho logístico nacional automatizado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
